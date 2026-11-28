@@ -1,4 +1,7 @@
-# Weather Station Unit Converter
+---
+layout: page
+title: "Weather Station Unit Converter"
+--- 
 
 **Grading Notes: If your code does not compile, the best grade you can receive is a C. Only use techniques and concepts that have been covered in the book or lectures. Using other concepts or techniques will result in 0 credit.**
 

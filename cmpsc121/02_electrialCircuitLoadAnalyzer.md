@@ -1,4 +1,7 @@
-# Electrical Circuit Load Analyzer
+---
+layout: page
+title: "Electrical Circuit Load Analyzer"
+---
 
 **Grading Notes: If your code does not compile, the best grade you can receive is a C. Only use techniques and concepts that have been covered in the book or lectures. Using other concepts or techniques will result in 0 credit.**
 
