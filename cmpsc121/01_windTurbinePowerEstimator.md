@@ -21,29 +21,29 @@ Your program should prompt the user for the following information:
 
 Using this information, calculate the following quantities.
 
-- **Swept Area  
-  **The swept area is the area of the circle formed by the rotating turbine blades  
+- **Swept Area**<br />
+  The swept area is the area of the circle formed by the rotating turbine blades  
     
   A = πr²  
     
   where r is the length of a turbine blade. Use 3.14159265 as the value of π.
 
-- **Available Wind Power  
-  **The power available in the wind, measured in watts, is given by  
+- **Available Wind Power**<br /> 
+  The power available in the wind, measured in watts, is given by  
     
   P = 0.5 × ρ × A × v³  
     
   where ρ is the air density, A is the swept area, and v is the wind speed.
 
-- **Electrical Power  
-  **A wind turbine converts only a portion of the available wind power into electrical power. The estimated electrical power, measured in kilowatts, is given by  
+- **Electrical Power**<br />  
+  A wind turbine converts only a portion of the available wind power into electrical power. The estimated electrical power, measured in kilowatts, is given by  
     
   Pₑ = (P × η) / 1000  
     
   where η is the turbine efficiency expressed as a decimal rather than a percentage.
 
-- **Daily Energy Production  
-  **Assuming the wind speed and other conditions remain constant throughout the day, the estimated daily energy production, measured in kilowatt-hours, is given by  
+- **Daily Energy Production**<br />  
+  Assuming the wind speed and other conditions remain constant throughout the day, the estimated daily energy production, measured in kilowatt-hours, is given by  
     
   E = 24 × Pₑ  
     

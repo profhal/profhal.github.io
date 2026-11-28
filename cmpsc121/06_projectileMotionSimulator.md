@@ -21,34 +21,34 @@ Assume that air resistance is negligible and that gravitational acceleration is 
 
 ## Calculations
 
-- **Angle Conversion  
-  **The trigonometric functions provided by the C++ \<cmath\> library expect angles expressed in radians.  
+- **Angle Conversion**<br />
+  The trigonometric functions provided by the C++ \<cmath\> library expect angles expressed in radians.  
     
   radians = degrees × π / 180
 
-- **Initial Horizontal Velocity  
+- **Initial Horizontal Velocity**<br />  
     
-  **Vₓ = V × cos(θ)  
-    
-  where V is the initial velocity and θ is the launch angle expressed in radians.
-
-- **Initial Vertical Velocity  
-    
-  **Vᵧ = V × sin(θ)  
+  Vₓ = V × cos(θ)  
     
   where V is the initial velocity and θ is the launch angle expressed in radians.
 
-- **Horizontal Position  
+- **Initial Vertical Velocity**<br />  
     
-  **x = Vₓ × t
+  Vᵧ = V × sin(θ)  
+    
+  where V is the initial velocity and θ is the launch angle expressed in radians.
 
-- **Vertical Position  
-    
-  **y = Vᵧ × t − 0.5 × g × t²
+- **Horizontal Position**<br />  
+  
+  x = Vₓ × t
 
-- **Vertical Velocity  
+- **Vertical Position**<br />  
     
-  **vᵧ = Vᵧ − g × t
+  y = Vᵧ × t − 0.5 × g × t²
+
+- **Vertical Velocity**<br />  
+    
+  vᵧ = Vᵧ − g × t
 
 ## Simulation
 
@@ -66,17 +66,17 @@ Continue the simulation until the next calculated vertical position would be bel
 
 At the conclusion of the simulation, display the following theoretical values:
 
-- **Total Flight Time  
+- **Total Flight Time**<br />  
     
-  **T = 2 × Vᵧ / g
+  T = 2 × Vᵧ / g
 
-- **Maximum Height  
+- **Maximum Height**<br />  
     
-  **H = Vᵧ² / (2 × g)
+  H = Vᵧ² / (2 × g)
 
-- **Horizontal Range  
+- **Horizontal Range**<br />  
     
-  **R = Vₓ × T
+  R = Vₓ × T
 
 ## Function Requirements
 

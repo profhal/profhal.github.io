@@ -24,16 +24,16 @@ Using a switch statement, determine which conversion the user selected, prompt t
 
 Use the following conversion formulas.
 
-- **Temperature  
-  **C = (F − 32) × 5 / 9  
+- **Temperature**<br />
+  C = (F − 32) × 5 / 9  
   F = C × 9 / 5 + 32
 
-- **Wind Speed  
-  **knots = mph / 1.15078  
+- **Wind Speed**<br />
+  knots = mph / 1.15078  
   mph = knots × 1.15078
 
-- **Atmospheric Pressure  
-  **hPa = inHg × 33.8639  
+- **Atmospheric Pressure**<br />
+  hPa = inHg × 33.8639  
   inHg = hPa / 33.8639
 
 Display the original measurement and the converted measurement, including the appropriate units. Display both measurements to two decimal places.

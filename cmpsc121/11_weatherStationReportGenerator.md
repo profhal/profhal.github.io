@@ -41,17 +41,14 @@ Read the observations into a two-dimensional array capable of storing 100 rows a
 
 Convert the measurements using the following formulas:
 
-- **Temperature (Celsius)  
-    
-  **C = (F − 32) × 5 / 9
+- **Temperature (Celsius)**<br />
+  C = (F − 32) × 5 / 9
 
-- **Wind Speed (Kilometers per Hour)  
-    
-  **km/h = mph × 1.609344
+- **Wind Speed (Kilometers per Hour)**<br />
+  km/h = mph × 1.609344
 
-- **Atmospheric Pressure (Hectopascals)  
-    
-  **hPa = inHg × 33.8639
+- **Atmospheric Pressure (Hectopascals)**<br />
+  hPa = inHg × 33.8639
 
 Relative humidity does not require conversion but we do need to classify each observation according to its relative humidity.
 

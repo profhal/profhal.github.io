@@ -19,27 +19,27 @@ Your program should prompt the user for the following information:
 
 Using this information, calculate the following quantities.
 
-- **Current  
-  **Using Ohm's Law, calculate the current drawn by the device.  
+- **Current**<br />  
+  Using Ohm's Law, calculate the current drawn by the device.  
     
   I = V / R  
     
   where V is the supply voltage and R is the device resistance.
 
-- **Power  
-  **Calculate the electrical power consumed by the device, measured in watts.  
+- **Power**<br /> 
+  Calculate the electrical power consumed by the device, measured in watts.  
     
   P = V × I
 
-- **Circuit Utilization  
-  **Calculate the percentage of the circuit breaker's rated capacity being used by the device.  
+- **Circuit Utilization**<br />  
+  Calculate the percentage of the circuit breaker's rated capacity being used by the device.  
     
   U = (I / B) × 100  
     
   where B is the circuit breaker rating.
 
-- **Circuit Status  
-  **Classify the circuit utilization according to the following criteria:
+- **Circuit Status**<br />  
+  Classify the circuit utilization according to the following criteria:
 
 | **Utilization**                    | **Status**  |
 |------------------------------------|-------------|

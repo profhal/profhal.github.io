@@ -11,7 +11,7 @@ Write a C++ program that uses historical solar energy production data to predict
 
 ## Historical Data
 
-The input file contains an unknown number of historical daily observations from a single solar energy installation.
+The input file will contain an unknown number of historical daily observations from a single solar energy installation.  Here is an example input file [solar.txt].
 
 Each observation consists of four whitespace-separated numerical values.
 
