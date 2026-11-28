@@ -1,0 +1,41 @@
+---
+layout: default
+---
+
+<article class="wayfinder">
+
+    <header class="wayfinder-header">
+
+        <div class="wayfinder-brand">
+            <a href="{{ '/wayfinder/' | relative_url }}">
+                WayFinder
+            </a>
+        </div>
+
+        <nav class="wayfinder-breadcrumb" aria-label="Breadcrumb">
+            <a href="{{ '/' | relative_url }}">Home</a>
+            /
+            <a href="{{ '/wayfinder/' | relative_url }}">WayFinder</a>
+            /
+            {{ page.title }}
+        </nav>
+
+        <h1>{{ page.title }}</h1>
+
+        {% if page.subtitle %}
+            <p class="wayfinder-subtitle">{{ page.subtitle }}</p>
+        {% endif %}
+
+    </header>
+
+    <div class="wayfinder-content">
+        {{ content }}
+    </div>
+
+    <footer class="wayfinder-footer">
+        <a href="{{ '/wayfinder/' | relative_url }}">
+            ← Refactor
+        </a>
+    </footer>
+
+</article>

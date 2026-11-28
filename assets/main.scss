@@ -179,3 +179,91 @@ table td {
     font-size: 0.9rem;
     line-height: 1.5;
 }
+
+.refactor-brand {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    margin-bottom: 0.5rem;
+}
+
+.refactor-brand a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.refactor-breadcrumb {
+    font-size: 0.85rem;
+    opacity: 0.8;
+    margin-bottom: 1.5rem;
+}
+
+.refactor-header {
+    margin-bottom: 2rem;
+}
+
+
+.wayfinder-subtitle {
+    font-size: 1.15rem;
+    font-style: italic;
+    opacity: 0.8;
+}
+
+.wayfinder-footer {
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 1px solid #ccc;
+    font-size: 0.9rem;
+}
+
+.wayfinder-brand {
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    margin-bottom: 0.5rem;
+}
+
+.wayfinder-brand a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.wayfinder-breadcrumb {
+    font-size: 0.85rem;
+    opacity: 0.8;
+    margin-bottom: 1.5rem;
+}
+
+.wayfinder-header {
+    margin-bottom: 2rem;
+}
+
+.wayfinder-subtitle {
+    font-size: 1.15rem;
+    font-style: italic;
+    opacity: 0.8;
+}
+
+.wayfinder-footer {
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 1px solid #ccc;
+    font-size: 0.9rem;
+}
+
+#maze-library {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+}
+
+.maze {
+    padding: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.maze h2 {
+    margin-top: 0;
+}

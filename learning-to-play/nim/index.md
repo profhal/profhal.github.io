@@ -214,7 +214,7 @@ We call leaving the pile of sticks in a multiple of 4 the *Secret Sauce*. As tha
 
 This suggests that their success against NaiveRandom cannot be explained simply by how closely they imitate M4 with respect to the Secret Sauce.
 
-### 6.2 Understanding Missed Secret Sauce Opportunities
+### 6.2 Missed Secret Sauce Opportunities
 An agent's effectiveness doesn't relate only to the times it applies the Secret Sauce. An agent's failure to maintain winning positions depends on
 
 - how frequently it encounters winning opportunities
@@ -296,6 +296,22 @@ Table 1 describes each metric is telling us and what to look for in their graphs
   </figcaption>
 </figure>
 
+### 6.3 Missed Sauce Opportunities: Winning vs. Losing
+Now, let's examine what happens when we look at Secret Sauce move analysis when we separate the statistics into two groups: when an agent wins games and when it loses games.
+
+<figure id="fig-constant-strategies" class="numbered">
+  <iframe
+    src="{{ 'nim_separated_sauce_stats_explorer.html' }}"
+    width="100%"
+    height="2850"
+    style="border: none;"
+    title="Nim: Understanding Missed Sauce Opportunities By Win/Loss">
+  </iframe>
+
+  <figcaption>
+     Explore how Nim agents encounter and miss winning opportunities as the winner or loser as pile size increases.
+  </figcaption>
+</figure>
 
 
 ### We continue to dig. ***Stay tuned...***

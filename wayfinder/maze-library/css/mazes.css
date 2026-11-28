@@ -1,0 +1,39 @@
+.maze-board {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 2px;
+
+    width: 100%;
+    max-width: 400px;
+
+    background-color: #999;
+    border: 2px solid #999;
+}
+
+.maze-cell {
+    aspect-ratio: 1 / 1;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #eeeae0;
+
+    font-family: sans-serif;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.barrier {
+    background-color: #303630;
+}
+
+.start {
+    background-color: #39805b;
+    color: white;
+}
+
+.finish {
+    background-color: #b65a40;
+    color: white;
+}

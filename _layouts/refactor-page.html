@@ -1,0 +1,41 @@
+---
+layout: default
+---
+
+<article class="refactor">
+
+    <header class="refactor-header">
+
+        <div class="refactor-brand">
+            <a href="{{ '/refactor/' | relative_url }}">
+                Refactor
+            </a>
+        </div>
+
+        <nav class="refactor-breadcrumb" aria-label="Breadcrumb">
+            <a href="{{ '/' | relative_url }}">Home</a>
+            /
+            <a href="{{ '/refactor/' | relative_url }}">Refactor</a>
+            /
+            {{ page.title }}
+        </nav>
+
+        <h1>{{ page.title }}</h1>
+
+        {% if page.subtitle %}
+            <p class="refactor-subtitle">{{ page.subtitle }}</p>
+        {% endif %}
+
+    </header>
+
+    <div class="refactor-content">
+        {{ content }}
+    </div>
+
+    <footer class="refactor-footer">
+        <a href="{{ '/refactor/' | relative_url }}">
+            ← Refactor
+        </a>
+    </footer>
+
+</article>
