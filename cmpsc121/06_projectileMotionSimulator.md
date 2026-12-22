@@ -24,31 +24,32 @@ Assume that air resistance is negligible and that gravitational acceleration is 
 - **Angle Conversion**<br />
   The trigonometric functions provided by the C++ \<cmath\> library expect angles expressed in radians.  
     
-  radians = degrees × π / 180
+  radians = degrees × $\dfrac{\pi}{180}$
 
 - **Initial Horizontal Velocity**<br />  
     
-  Vₓ = V × cos(θ)  
+  $v_x = v_0 \cos(\theta)$  
     
-  where V is the initial velocity and θ is the launch angle expressed in radians.
+  where $v_0$ is the initial velocity and $\theta$ is the launch angle expressed in radians.
 
 - **Initial Vertical Velocity**<br />  
+
+  $v_y = v_0 \sin(\theta)$    
     
-  Vᵧ = V × sin(θ)  
-    
-  where V is the initial velocity and θ is the launch angle expressed in radians.
+  where $v_0$ is the initial velocity and $\theta$ is the launch angle expressed in radians.
 
 - **Horizontal Position**<br />  
   
-  x = Vₓ × t
+  $x = v_x t$
 
 - **Vertical Position**<br />  
     
-  y = Vᵧ × t − 0.5 × g × t²
+  $y = v_y t - \dfrac{gt^2}{2}$
 
 - **Vertical Velocity**<br />  
     
-  vᵧ = Vᵧ − g × t
+  $v_y = v_y - g t$
+
 
 ## Simulation
 
@@ -67,30 +68,30 @@ Continue the simulation until the next calculated vertical position would be bel
 At the conclusion of the simulation, display the following theoretical values:
 
 - **Total Flight Time**<br />  
-    
-  T = 2 × Vᵧ / g
+
+  $t = \dfrac{2 v_y}{g}$
 
 - **Maximum Height**<br />  
     
-  H = Vᵧ² / (2 × g)
+  $h = \dfrac{v_y^2}{2g}$
 
 - **Horizontal Range**<br />  
     
-  R = Vₓ × T
+  $r = \dfrac{v_0^2 \sin(2\theta)}{g}$
 
 ## Function Requirements
 
 Your program must define and use the following functions.
 
-| **Function**       | **Purpose**                                                                             |
-|--------------------|-----------------------------------------------------------------------------------------|
-| degreesToRadians   | Convert an angle from degrees to radians.                                               |
-| horizontalPosition | Calculate the horizontal position at a specified time.                                  |
-| verticalPosition   | Calculate the vertical position at a specified time.                                    |
-| verticalVelocity   | Calculate the vertical velocity at a specified time.                                    |
-| flightTime         | Calculate the total flight time.                                                        |
-| maximumHeight      | Calculate the maximum height.                                                           |
-| motionStatus       | Return a string describing the motion of the projectile based on its vertical velocity. |
+| **Function**          | **Purpose**                                                                             |
+|-----------------------|-----------------------------------------------------------------------------------------|
+| degreesToRadians      | Convert an angle from degrees to radians.                                               |
+| getHorizontalPosition | Calculate the horizontal position at a specified time.                                  |
+| getVerticalPosition   | Calculate the vertical position at a specified time.                                    |
+| getVerticalVelocity   | Calculate the vertical velocity at a specified time.                                    |
+| getFlightTime         | Calculate the total flight time.                                                        |
+| getMaximumHeight      | Calculate the maximum height.                                                           |
+| getMotionStatus       | Return a string describing the motion of the projectile based on its vertical velocity. |
 
 All function parameters must be passed by value. Each function should return its calculated result rather than display it.
 

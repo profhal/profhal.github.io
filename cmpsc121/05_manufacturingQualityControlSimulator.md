@@ -12,18 +12,84 @@ Write a C++ program that simulates the production and quality inspection of seve
 Your program should prompt the user for the following information:
 
 - Number of batches to manufacture
+  - This is how many times to execute the manufacturing simulation.
 
 - Number of components per batch
+  - This is how many components each simulation should create.
 
 - Target component length (millimeters)
+  - The ideal length of the component.
+
+- Standard Deviation (millimeters)
+  - The standard deviation of the machine. The smaller the standard deviation, the closer together all measurements will be. Higher precision machines have smaller standard deviations.
 
 - Acceptable tolerance (millimeters)
+  - The most the length of a component can differ from the target.
 
-**Simulating Variability**
+### Simulating Variability
 
-To simulate manufacturing variability, generate a random integer between −10 and 10, inclusive, for each component. Divide this value by 100.0 and add it to the target length to obtain the actual component length.
+To simulate manufacturing variability, we will use random numbers, but in a different way. So far, we have been using a uniform distribution of numbers. That is, when we call `rand()`, every number it can generate is as likely to appear as any other. However, manufacturing defects don't occur uniformly: larger defects are more unlikely than smaller ones. To handle this, we will use a normal distribution where we set an mean and a standard deviation. The more standard deviations away from the mean a value is, the less likely it is to occur.
 
-For example, if the target length is 25.00 mm and the randomly generated integer is −7, the actual component length is 24.93 mm.
+First, we need to change the way we produce random numbers. We will now use elements from the C++ library, `<random>`. To start, we need to create the random number generator:
+
+```cpp
+#include <random>
+
+int main() {
+
+    random_device rd;
+    mt19937 generator(rd);
+
+    . . .
+}
+```
+
+The `random_device` object is supposed to provide non-deterministic random numbers, usually via the operating system. However, this is implementation depenedent and can be a bit slow. So, we use it as a seed for a psuedorandom number generator. We are using `mt19937`. The `mt` part stands for Mersenne Twister, the underlying algorithm, and the 19937 refers to the the exponent in the expression $2^{19937} - 1$, a prime number (specifically, a Mersenne prime, a prime number of the form $2^x - 1$).
+
+Now that we have a generator, we want to constrain the numbers we produce. First, we will look at a uniform distribution for generating a value from a standard 6-sided die.
+
+```cpp
+#include <random>
+
+int main() {
+
+    random_device rd;
+    mt19937 generator(rd);
+
+    uniform_int_distribution<int> die(1, 6);
+
+    int face = die(generator);
+
+    . . .
+}
+```
+
+This would be how we replace an implementation with `srand()` and `rand()`.
+
+For a normal distribution, we replace the line where we establish the uniform distribution:
+
+```cpp
+#include <random>
+
+int main() {
+
+    double mean = 25.0;
+    double std = 0.03;
+
+    random_device rd;
+    mt19937 generator(rd);
+
+    normal_distribution<double> length(mean, std);
+
+    double rodLength = length(generator);
+
+    . . .
+}
+```
+Then, `rodLength` will get a random number centered around 25.0. You can use a mean of 25.0 and a standard deviation of 0.03 for the assignment.
+
+
+### Classifying Component Condition
 
 Classify each component according to the following criteria:
 
@@ -69,6 +135,7 @@ Manufacturing Quality Control Simulator
 Enter number of batches: 2
 Enter components per batch: 5
 Enter target length (mm): 25.00
+Enter standard deviation (mm): 0.03
 Enter tolerance (mm): 0.05
 
 Batch 1
@@ -108,7 +175,7 @@ Batches Passed:           1
 Batches Failed:           1
 ```
 
-Your program must use nested for loops to simulate the manufacturing process and rand() to generate the variations in component length. Seed the random number generator once at the beginning of the program.
+Your program must use nested for loops to simulate the manufacturing process.
 
 Display all floating-point values to two decimal places. Use meaningful variable names and named constants where appropriate.
 

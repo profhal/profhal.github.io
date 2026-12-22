@@ -5,9 +5,9 @@ permalink: /wayfinder/maze-library/
 ---
 
 ## Maze Library
-- [2 Player Mazes](two-player/) <br />
-  A collection of mazes for at most two players.
-- [2-3 Player Mazes](three-player/)<br />
-  A collection of mazes for at most three players.
-- [2-4 Player Mazes](four-player/)<br />
-  A collection of mazes for at most four players.
+
+<link rel="stylesheet" href="css/mazes.css">
+
+<script src="js/mazes.js" defer></script>
+
+<div id="maze-library"></div>

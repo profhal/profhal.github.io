@@ -15,9 +15,9 @@ Your program should prompt the user for the following information:
 
 - Pump flow rate (liters per minute)
 
-- Minimum water consumption rate (liters per minute)
+- Mean water consumption rate (liters per minute)
 
-- Maximum water consumption rate (liters per minute)
+- Standard deviation of water consumption rate (liters per minute)
 
 - Duration of the simulation (minutes)
 
@@ -27,7 +27,7 @@ Initially, the tank is full and the pump is off.
 
 During each minute of the simulation, perform the following operations in order:
 
-1.  Randomly generate the amount of water consumed using the minimum and maximum consumption rates.
+1.  Randomly generate (using a normal distribution with the provided inputs) the amount of water consumed using the minimum and maximum consumption rates.
 
 2.  Remove the consumed water from the tank. If there is insufficient water, remove only the available water.
 
@@ -49,14 +49,13 @@ For each minute, display the amount of water consumed, the amount of water added
 
 Your program must define and use the following functions.
 
-| **Function**        | **Purpose**                                                                      |
-|---------------------|----------------------------------------------------------------------------------|
-| generateConsumption | Generate and return a random consumption amount within the specified range.      |
-| calculatePercentage | Calculate and return the percentage of the tank's capacity occupied by water.    |
-| consumeWater        | Modify the amount of water in the tank and return the actual amount consumed.    |
-| addWater            | Modify the amount of water in the tank and return the actual amount added.       |
-| updatePumpStatus    | Modify the pump status based on the percentage of water remaining in the tank.   |
-| updateStatistics    | Update the cumulative amounts of water consumed and added during the simulation. |
+| **Function**         | **Purpose**                                                                      |
+|----------------------|----------------------------------------------------------------------------------|
+| generateConsumption  | Generate and return a random consumption amount within the specified range.      |
+| calculatePercentFull | Calculate and return the percentage of the tank's capacity occupied by water.    |
+| consumeWater         | Modify the amount of water in the tank and return the actual amount consumed.    |
+| addWater             | Modify the amount of water in the tank and return the actual amount added.       |
+| updatePumpStatus     | Modify the pump status based on the percentage of water remaining in the tank.   |
 
 Use pass-by-reference for parameters whose values must be modified by a function. Use pass-by-value for all other parameters.
 
@@ -81,34 +80,40 @@ Water Tank Control Simulator
 
 Enter tank capacity (L): 100
 Enter pump flow rate (L/min): 40
-Enter minimum consumption (L/min): 15
-Enter maximum consumption (L/min): 25
-Enter simulation duration (min): 8
+Enter mean consumption rate (L/min): 20
+Enter standard deviation of flow rate (L/min): 2
+Enter simulation duration (min): 16
 
 Minute  Used (L)  Added (L)  Left (L)  Capacity  Pump
 ----------------------------------------------------
-     1        20          0        80    80.00%   OFF
-     2        18          0        62    62.00%   OFF
-     3        22          0        40    40.00%   OFF
-     4        20         40        60    60.00%    ON
-     5        15         40        85    85.00%    ON
-     6        20         35       100   100.00%    ON
-     7        18          0        82    82.00%   OFF
-     8        22          0        60    60.00%   OFF
+     1     21.02       0.00     78.98     78.98      
+     2     22.74       0.00     56.24     56.24   OFF
+     3     23.12       0.00     33.12     33.12   OFF
+     4     19.22       0.00     13.90     13.90   OFF
+     5     24.49      40.00     40.00     40.00    ON
+     6     19.96      40.00     60.04     60.04    ON
+     7     21.92      40.00     78.12     78.12    ON
+     8     20.57      40.00     57.55     57.55   OFF
+     9     21.51      40.00     36.04     36.04   OFF
+    10     20.64      40.00     15.40     15.40   OFF
+    11     23.07      40.00     40.00     40.00    ON
+    12     15.57      40.00     64.43     64.43    ON
+    13     21.19      40.00     83.24     83.24    ON
+    14     19.12      40.00     64.13     64.13   OFF
+    15     20.71      40.00     43.42     43.42   OFF
+    16     22.94      40.00     20.48     20.48   OFF
 
 Simulation Summary
 --------------------------------
-Total Water Consumed: 155 L
-Total Water Added:    115 L
-Pump Operating Time:    3 minutes
-Final Water Level:     60 L
-Final Capacity:        60.00%
+Total Water Consumed: 337.77 L
+Total Water Added:    240.00 L
+Pump Operating Time:  6.00 minutes
+Final Water Level:    20.48 L
+Final Capacity:       20.48%
 ```
 
-Use integers to represent quantities of water and floating-point values to represent percentages. Display percentages to two decimal places.
+Display floating-point values to two decimal places.
 
-You may assume that the user enters valid, positive integers and that the minimum consumption rate does not exceed the maximum consumption rate.
-
-Seed the random number generator once at the beginning of the program. Your results will likely differ from those shown in the sample execution.
+You may assume that the user enters valid, positive values.
 
 Use meaningful variable names and named constants where appropriate.

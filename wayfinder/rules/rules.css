@@ -1,0 +1,20 @@
+#wf{max-width:46rem;margin:1rem auto;line-height:1.65;overflow-wrap:anywhere}
+#wf .intro,#wf .instruction-heading,#wf .reference-item{display:flex;align-items:center;gap:1rem}
+#wf .intro{background:#faf5e8;color:#162f49;padding:clamp(.7rem,3vw,2rem);border-top:4px solid #bb903e}
+#wf .intro img{max-width:24%;height:auto}
+#wf small{font: bold .72rem/1.5 system-ui;letter-spacing:.09em}
+#wf .intro h2{font: bold clamp(1.45rem,4vw,2.2rem)/1.15 Georgia,serif;color:inherit;margin:.4rem 0;border:none;padding:0}
+#wf .intro a,#wf nav a{color:#193954;font-weight:bold;text-decoration:underline;text-underline-offset:4px}
+#wf nav{position:static;display:flex;flex-wrap:wrap;gap:.45rem 1.3rem;background:#faf5e8;padding:1rem;font-size:.95rem;border-top:1px solid #dbcda9}
+#wf :is(h2,h3,nav){scroll-margin-top:5rem}
+#wf h2{clear:both;border-top:2px solid #bc9144;padding-top:1rem;margin:0 0 1rem}
+#wf .back{display:block;text-align:right;margin:1.5rem 0 .4rem;font-size:.9rem}
+#wf figure{margin:1rem auto;text-align:center}
+#wf .diagram{display:block;width:100%;max-width:30rem;height:auto;margin:1rem auto}
+#wf .example-turn{max-width:40rem}
+#wf figcaption{font-style:italic;font-size:.95rem}
+#wf .instruction-heading h3,#wf .reference-item p{margin:0}
+#wf .instruction-heading,#wf .reference-item{padding:.8rem 0;border-bottom:1px solid #c9bea8}
+#wf .instruction-icon,#wf .reference-item img{width:3.3rem;height:auto}
+#wf math{display:block;max-width:100%;overflow-x:auto;padding:.8rem 0;font-size:clamp(.86rem,3vw,1.12rem)}
+@media print{#wf .back,#wf nav{display:none}#wf figure,#wf .reference-item{break-inside:avoid}}

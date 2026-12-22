@@ -4,9 +4,14 @@ layout: default
 
 <article class="wayfinder">
 
-    <nav class="wayfinder-breadcrumb" aria-label="Breadcrumb">
-        <a href="{{ '/' | relative_url }}">Home</a>
-        / WayFinder
+    <nav class="breadcrumbs">
+        <a href="{{ '/' | relative_url }}">Home</a> /
+
+        {% if page.url != '/wayfinder/' %}
+            <a href="{{ '/wayfinder/' | relative_url }}">WayFinder</a> /
+        {% endif %}
+
+        {{ page.title }}
     </nav>
 
     <header class="wayfinder-header">

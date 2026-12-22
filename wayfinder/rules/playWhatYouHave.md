@@ -64,12 +64,12 @@ Use different colored dice if possible, or place the dice in labeled areas in fr
 
 Use the following values to determine direction:
 
-| Roll | Direction |
-|---|---|
-| 1 | ↑ UP |
-| 2 | → RIGHT |
-| 3 | ↓ DOWN |
-| 4 | ← LEFT |
+| Roll   | Direction  |
+|--------|------------|
+| 1      | ↑ UP       |
+| 2      | → RIGHT    |
+| 3      | ↓ DOWN     |
+| 4      | ← LEFT     |
 | 5 or 6 | Roll again |
 
 Whenever you roll a 5 or 6 on a direction die, keep rolling that die until you get a value between 1 and 4.
@@ -96,10 +96,6 @@ Or create a maze of your own!
 
 There is no right way for your WayFinder game to look. Your barriers don't have to match. Your player tokens don't have to come from the same game. Your dice don't have to be the same color.
 
-All you need is a maze, some dice, a few friends, and a little curiosity.
-
-**Play with whatcu got!**
-
-*Roll. Plan. Navigate. Adapt.*
+All you need is a maze, some dice, and a little curiosity.
 
 **WayFinder — An Atelier Game**

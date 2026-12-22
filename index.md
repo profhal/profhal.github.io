@@ -19,6 +19,18 @@ Play the games, challenge the agents, and make your own discoveries.
 </div>
 
 <div class="featured-section" markdown="1">
+## *Board Games*
+
+A collection of board games I have designed.
+
+### [WayFinder](/wayfinder/)
+
+Navigate a maze using dice. Roll. Plan. Navigate. Adapt.
+
+
+</div>
+
+<div class="featured-section" markdown="1">
 ## Other Topics
 
 - [Math](/math/)

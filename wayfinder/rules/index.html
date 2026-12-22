@@ -1,0 +1,470 @@
+---
+layout: wayfinder
+title: Rules of Play
+subtitle: Find your own way.
+permalink: /wayfinder/rules/
+---
+<link rel="stylesheet" href="rules.css">
+<div id="wf">
+<div class="intro">
+<img src="images/compass.webp" alt="" width="102">
+<div><small>ROLL · PLAN · NAVIGATE · ADAPT</small>
+<h2>Find your own way.</h2>
+<a href="#quick-reference">Quick reference ↓</a></div></div>
+<nav aria-label="Rules of play" id="contents"><a href="#welcome-to-wayfinder">Overview</a><a href="#game-setup">Setup</a><a href="#understanding-the-dice">Dice</a><a href="#special-instructions">Special instructions</a><a href="#taking-a-turn">Taking a turn</a><a href="#moving">Moving</a><a href="#winning">Winning</a><a href="#an-example-turn">Example turn</a><a href="#for-the-curious">For the curious</a></nav>
+
+
+<h2 id="welcome-to-wayfinder">Welcome to WayFinder</h2>
+
+            <p>
+                Every roll presents a new challenge.
+                Choose your instructions, plan your route,
+                and navigate your way through the maze.
+            </p>
+
+            <h3 id="objective">Objective</h3>
+
+            <p>
+                Be the first player to complete a valid
+                sequence of instructions ending on the
+                finish square.
+            </p>
+
+            <h3 id="components">Components</h3>
+
+            <ul>
+                <li>Game board (1)</li>
+                <li>Pawns (1 per player, purple and orange)</li>
+                <li>Barriers (30, navy blue discs)</li>
+                <li>Finish marker (1, red wink)</li>
+                <li>Instruction dice (5 per player)
+                    <ul><li>Compass dice with sides N, S, E, W, NE, NW, SE, and SW.</li></ul>
+                </li>
+                <li>Instruction count dice - d4 (1 per player)
+                    <ul><li>The standard four-sided die.</li></ul>
+                </li>
+                <li>Special instruction dice - d6 (1 per player)</li>
+                <li>Destination markers (20, purple winks)</li>
+                <li>Maze cards (34, including 10 blank)</li>
+                <li>Compass cards (1 per player)</li>
+            </ul>
+
+        
+<a class="back" href="#contents">Contents ↑</a>
+<h2 id="game-setup">Game Setup</h2>
+
+            <ol>
+                <li>Select a maze card.</li>
+                <li>Arrange the barriers on the board.</li>
+                <li>Place finish marker.</li>
+                <li>Place the pawns at the start.</li>
+                <li>Distribute the dice and compass cards to each player.</li>
+                <li>Determine who will play first.</li>
+            </ol>
+
+            <figure>
+                <img class="diagram" src="images/setup.webp" alt="Example game setup">
+
+                <figcaption>
+                    An example maze setup.
+                </figcaption>
+            </figure>
+
+            <br>
+
+            <p style="text-align:center"><em>There are over<br><strong><span style="color:#800020">1,000,000,000,000,000,000,000</span></strong><br>different board configurations!</em></p>
+
+        
+<a class="back" href="#contents">Contents ↑</a>
+<h2 id="understanding-the-dice">Understanding the Dice</h2>
+
+            <h3 id="direction-dice">Direction Dice</h3>
+
+            <p>
+                The five direction dice determine the
+                movement instructions available to you.
+            </p>
+
+            <figure>
+                <img class="diagram" src="images/directions.webp" alt="Direction dice reference">
+
+                <figcaption>
+                    The eight possible directions.
+                </figcaption>
+            </figure>
+
+            <h3 id="instruction-count-die">Instruction Count Die</h3>
+
+            <p>
+                The instruction count die determines
+                how many instructions you must attempt
+                to execute during your turn.
+            </p>
+
+            <h3 id="special-instruction-die">Special Instruction Die</h3>
+
+            <p>
+                The special instruction die provides
+                an optional capability that may be used
+                during your turn or reserved for later.
+            </p>
+
+        
+<a class="back" href="#contents">Contents ↑</a>
+<h2 id="special-instructions">Special Instructions</h2>
+
+            <article class="instruction">
+
+                <div class="instruction-heading">
+                    <img class="instruction-icon" src="images/jump.webp" alt="">
+                    <h3 id="jump">Jump</h3>
+                </div>
+
+                <p>
+                    Jump over a barrier or another player into an unoccupied square. Jump replaces one instruction and can be used in any direction.
+                </p>
+
+                <figure>
+                    <img class="diagram" src="images/jump_example.webp" alt="Example of a jump">
+
+                    <figcaption>
+                        Using JUMP to cross a barrier.
+                    </figcaption>
+                </figure>
+
+            </article>
+
+            <article class="instruction">
+
+                <div class="instruction-heading">
+                    <img class="instruction-icon" src="images/garbage.webp" alt="">
+                    <h3 id="garbage-collection">Garbage Collection</h3>
+                </div>
+
+                <p>
+                    Remove a barrier and move into the square it occupied. Garbage Collection replaces one instruction and can be used in any direction.
+                </p>
+
+                <figure>
+                    <img class="diagram" src="images/garbage_example.webp" alt="Example of garbage collection">
+
+                    <figcaption>
+                        Removing a barrier from the maze.
+                    </figcaption>
+                </figure>
+
+            </article>
+
+        <article class="instruction">
+
+                <div class="instruction-heading">
+                    <img class="instruction-icon" src="images/nop.webp" alt="">
+                    <h3 id="no-operation-nop">No Operation (NOP)</h3>
+                </div>
+
+                <p>
+                    An instruction that causes no pawn movement. NOP replaces one instruction die.
+                </p>
+
+                <p>
+                    <strong>Example:</strong> Suppose a player is one square north of the finish. The square immediately north of the player is open, but the square beyond it is not. The available instructions are N, N, N, N, S, and the instruction count is 2. There are two legal two-instruction sequences: N-S and S-N, both resulting in no displacement. Replacing an N with the No Operation allows the player to execute ∅-S, ending on the finish square and winning the game.
+                </p>
+
+            </article>
+
+            <article class="instruction">
+
+                <div class="instruction-heading">
+                    <img class="instruction-icon" src="images/repeat.webp" alt="">
+                    <h3 id="repeat">Repeat</h3>
+                </div>
+
+                <p>
+                    Enables an instruction to be repeated. It can be used in place of an instruction die and replicates the preceding instruction.
+                </p>
+
+                <p>
+                    <strong>Example:</strong> Suppose the instruction dice include two E and at least one other instruction that could be executed, e.g., E-E-N. You can replace N with a REPEAT to get a third E.
+                </p>
+
+            </article>
+
+        <article class="instruction">
+
+                <div class="instruction-heading">
+                    <img class="instruction-icon" src="images/plus_one.webp" alt="">
+                    <h3 id="extra-instruction">Extra Instruction</h3>
+                </div>
+
+                <p>
+                    Allows for the inclusion of an additional instruction. 
+                </p>
+
+                <p>
+                    <strong>Example:</strong> A player rolls an instruction count of 2, applying the "+1" allows a third to be added.
+                </p>
+
+            </article>
+
+            <article class="instruction">
+
+                <div class="instruction-heading">
+                    <img class="instruction-icon" src="images/sleep.webp" alt="">
+                    <h3 id="sleep">Sleep</h3>
+                </div>
+
+                <p>
+                    Skips a turn. Requires all dice to be rolled on the next turn.
+                </p>
+
+                <p>
+                    <strong>Example.</strong> Suppose a player rolls a set of instructions and all valid moves to select from result in a suboptimal position. The player can play Sleep to skip their turn. All dice are rolled on the next turn.
+                </p>
+
+                <br>
+                <br>
+
+                <figure>
+                    <img class="diagram" src="images/sleepingPawn.webp" alt="A sleeping pawn with instruction dice">
+<!--
+                    <figcaption>
+                        Removing a barrier from the maze.
+                    </figcaption>
+-->
+                </figure>
+
+            </article>
+
+        
+<a class="back" href="#contents">Contents ↑</a>
+<h2 id="taking-a-turn">Taking a Turn</h2>
+
+            <p>
+                A turn begins with rolling at least all 5 instruction dice and the instruction count die. The special die must be rolled on a player's first turn and any turn after using a special instruction. An unused special instruction may be reserved to the next turn or can be given up and the die rolled with the rest.
+            </p>
+
+            <p>
+                The instruction count die tells you the number of instructions that must be used. Each instruction can only be used once. Any sequence that meets the required count may be chosen. If no sequences using the required count are available, a sequence using the most dice less than the instruction count must be made. If no moves are available, your turn ends without moving your pawn.
+            </p>
+
+            <p>
+                <strong>Example.</strong> A player rolls a 3 on the instruction count die. 
+                </p><ul>
+                    <li>If one or more 3-move sequences using the instruction dice are available, one must be chosen.</li>
+                    <li>If no 3 move sequences are available, but there are legal 2-move sequences, a 2-move sequence must be chosen.</li>
+                    <li>If no 2- or 3-move sequences are available, but there are legal 1-move sequences, one must be chosen.</li>
+                </ul>
+            
+
+            <p>
+                Special instructions are optional and are not considered when determining the required sequence length. However, a sequence using a special instruction may not be shorter than the longest valid sequence available without it, within the applicable instruction count.
+            </p>
+
+        <p>
+                <strong>Example.</strong> A player rolls a 3 on the instruction count die and a No Operation special instruction. Suppose there are no 3-move sequences available using the regular instruction dice, but there are 2-move sequences. The player <em>does not</em> have to include the No Operation to make a 3-move sequence.
+            </p>
+
+            <p>
+                <strong>Example.</strong> A player rolls a 1 on the instruction count die and a Jump special operation. Further, no single instructions can be executed, but the player's pawn is next to a single barrier. The player <em>is not</em> required to jump.
+            </p>
+
+            <h3 id="using-the-compass-cards">Using the Compass Cards</h3>
+
+            <p>
+                After rolling the instruction dice, it's recommended to place the dice in the corresponding positions on your compass card to help visualize the instructions.
+            </p>
+
+            <figure>
+                <img class="diagram" src="images/compassWithDice.webp" alt="The compass card with instruction dice.">
+
+                <figcaption>
+                    The compass card with instruction dice.
+                </figcaption>
+
+            </figure>
+
+        
+<a class="back" href="#contents">Contents ↑</a>
+<h2 id="moving">Moving</h2>
+
+            <p> 
+                Pawns move according to the selected instruction sequence. A pawn may not enter any square occupied by a barrier or another player. Jump permits passing over an occupied square. Garbage Collection permits removing a barrier and entering its square.             
+            </p>
+
+            <p>
+                <strong>Note.</strong> Diagonal movement between corner-touching barriers is permitted.
+            </p>
+
+            <h3 id="using-the-destination-markers">Using the Destination Markers</h3>
+
+            <p>
+                Place destination markers on the final squares of valid move sequences. Once all possible destinations have been identified, select your preferred destination.
+            </p>
+
+            <p>
+                Be sure to execute each instruction of the chosen sequence in order, including any barrier removal through Garbage Collection.
+            </p>
+
+            <br>
+
+            
+<a class="back" href="#contents">Contents ↑</a>
+<h2 id="winning">Winning</h2>
+
+            <p>
+                To win, a player needs to reach the Finish marker using a valid, complete sequence. Simply passing through the Finish marker is not enough to win.
+            </p>
+
+            <p>
+                <strong>Example.</strong> A player is required to use 3 instructions. The only 3-move sequence available passes through the Finish marker but terminates away from it. The player must move to the non-winning space.
+            </p>
+
+            <br>
+
+        
+<a class="back" href="#contents">Contents ↑</a>
+<h2 id="an-example-turn">An Example Turn</h2>
+
+            <p>
+                The following figure illustrates the possible moves for the blue pawn given the board and dice that were rolled.
+            </p>
+
+            <figure>
+                <img class="diagram example-turn" src="images/example_turn.webp" alt="Options on an example turn.">
+
+                <figcaption>
+                    Options on an example turn.
+                </figcaption>
+            </figure>
+
+            <p>
+                Any sequence involving Garbage Collection requires the removal of the barrier encountered during that sequence.
+            </p>
+
+
+        
+<a class="back" href="#contents">Contents ↑</a>
+<h2 id="for-the-curious">For the Curious</h2>
+
+            <h3 id="how-many-mazes">How many mazes?</h3>
+
+            <p>
+                WayFinder includes 30 barriers and a board consisting of 64 squares. Just how many different board configurations can be constructed using these components?
+            </p>
+            <p>
+                Let's begin by selecting the start and finish squares. There are 64 choices for the start and 63 remaining choices for the finish, giving us
+                <math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>64</mn><mo>×</mo><mn>63</mn><mo>=</mo><mn>4</mn><mo>,</mo><mn>032</mn></mrow><annotation encoding="application/x-tex">64 \times  63 = 4,032</annotation></semantics></math>
+                possible arrangements of the start and finish.
+            </p>
+            <p>
+                This leaves 62 squares in which to place barriers. If we wish to place exactly <i>k</i> barriers, the number of arrangements is given by the binomial coefficient
+                <math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mfrac linethickness="0"><mn>62</mn><mi>k</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mfrac><mrow><mn>62</mn><mi>!</mi></mrow><mrow><mi>k</mi><mi>!</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>62</mn><mo>−</mo><mi>k</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>!</mi></mrow></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">\binom{62}{k}=\frac{62!}{k!(62-k)!}.</annotation></semantics></math>
+                Since we may use anywhere from zero to 30 barriers, the total number of board configurations is <br>
+                <math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>64</mn><mo>⋅</mo><mn>63</mn><munderover><mo>∑</mo><mrow><mi>k</mi><mo>=</mo><mn>0</mn></mrow><mn>30</mn></munderover><mrow><mo stretchy="true" form="prefix">(</mo><mfrac linethickness="0"><mn>62</mn><mi>k</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">64\cdot63\sum_{k=0}^{30}\binom{62}{k}.</annotation></semantics></math>
+            </p>
+        <p>Evaluating this expression gives us
+               <math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8</mn><mo>,</mo><mn>358</mn><mo>,</mo><mn>855</mn><mo>,</mo><mn>452</mn><mo>,</mo><mn>987</mn><mo>,</mo><mn>007</mn><mo>,</mo><mn>661</mn><mo>,</mo><mn>056</mn></mrow><annotation encoding="application/x-tex">8,358,855,452,987,007,661,056</annotation></semantics></math>
+            </p>
+
+            <p>That's over eight sextillion board configurations!
+            </p>
+            <p>But have we counted some configurations more than once? What if two configurations differ only by a rotation or reflection of the board?
+            </p>
+            <p>
+            Let's explore that next.
+            </p>
+
+            <h3 id="accounting-for-symmetry">Accounting for Symmetry</h3>
+            
+            <p>
+                If we rotate a WayFinder board by 90, 180, or 270 degrees, have we really created a different maze?
+            </p>
+            <p>
+                Every configuration has four distinct orientations under rotation. Since the board has no central square, rotating the board always changes the location of the start square.
+            </p>
+            <p>
+                We can therefore divide our original count by four to eliminate rotationally equivalent configurations.
+            </p>
+
+            <p>
+                Reflections, however, present a more interesting problem. Some configurations are unchanged when reflected across a diagonal.
+            </p>
+            <p>
+                To account for this, we use a mathematical result known as <em>Burnside's Lemma</em>. It states that the number of distinct configurations is the average number of configurations left unchanged by each symmetry.
+            </p>
+
+        <p>
+                A square has eight symmetries: the identity, three rotations, and four reflections. Only the identity and the two diagonal reflections can leave a WayFinder configuration unchanged.
+            </p>
+            <p>
+                For a configuration to be unchanged by a diagonal reflection, the start and finish must lie on the diagonal. This leaves six individual squares and 28 pairs of reflected squares available for barriers.
+            </p>
+            <p>
+                Each barrier placed on the diagonal uses one disc, while each reflected pair uses two. Consequently, we must have <i>i+2j ≤ 30</i>.
+            </p>
+            <p>
+                The number of configurations unchanged by either particular diagonal reflection is
+                <math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>M</mi><mo>=</mo><mn>8</mn><mo>⋅</mo><mn>7</mn><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>0</mn></mrow><mn>6</mn></munderover><munderover><mo>∑</mo><mrow><mi>j</mi><mo>=</mo><mn>0</mn></mrow><mrow><mo stretchy="false" form="prefix">⌊</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>30</mn><mo>−</mo><mi>i</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>/</mi><mn>2</mn><mo stretchy="false" form="postfix">⌋</mo></mrow></munderover><mrow><mo stretchy="true" form="prefix">(</mo><mfrac linethickness="0"><mn>6</mn><mi>i</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mfrac linethickness="0"><mn>28</mn><mi>j</mi></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow><annotation encoding="application/x-tex">M=8\cdot7\sum_{i=0}^{6}\sum_{j=0}^{\lfloor(30-i)/2\rfloor}\binom{6}{i}\binom{28}{j}.</annotation></semantics></math>
+                If <i>N</i> is our original count, Burnside's Lemma gives us
+                <math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>N</mi><mo>+</mo><mn>2</mn><mi>M</mi></mrow><mn>8</mn></mfrac><mi>.</mi></mrow><annotation encoding="application/x-tex">\frac{N+2M}{8}.</annotation></semantics></math>
+            </p>
+            <p>
+                The result?
+                <math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mo>,</mo><mn>044</mn><mo>,</mo><mn>856</mn><mo>,</mo><mn>931</mn><mo>,</mo><mn>734</mn><mo>,</mo><mn>873</mn><mo>,</mo><mn>576</mn><mo>,</mo><mn>480</mn></mrow><annotation encoding="application/x-tex">1,044,856,931,734,873,576,480</annotation></semantics></math>
+                Over a sextillion geometrically distinct board configurations. And that's before rolling a single die! Of course, the calculation counts all possible board configurations, including those that may not be particularly interesting or enjoyable to play.
+            </p><p>
+
+        </p>
+<a class="back" href="#contents">Contents ↑</a>
+<h2 id="quick-reference">Quick Reference</h2>
+
+            <div class="reference-item">
+                <img src="images/jump.webp" alt="">
+                <div>
+                    <strong><a href="#jump">Jump</a></strong>
+                    <p>Jump over an obstacle.</p>
+                </div>
+            </div>
+
+            <div class="reference-item">
+                <img src="images/repeat.webp" alt="">
+                <div>
+                    <strong><a href="#repeat">Repeat</a></strong>
+                    <p>Repeat a direction instruction.</p>
+                </div>
+            </div>
+
+            <div class="reference-item">
+                <img src="images/sleep.webp" alt="">
+                <div>
+                    <strong><a href="#sleep">Sleep</a></strong>
+                    <p>Skip your turn and refresh your dice.</p>
+                </div>
+            </div>
+
+            <div class="reference-item">
+                <img src="images/plus_one.webp" alt="">
+                <div>
+                    <strong><a href="#extra-instruction">Extra Instruction</a></strong>
+                    <p>Increase your instruction count by one.</p>
+                </div>
+            </div>
+
+            <div class="reference-item">
+                <img src="images/nop.webp" alt="">
+                <div>
+                    <strong><a href="#no-operation-nop">No Operation</a></strong>
+                    <p>Execute an instruction without moving.</p>
+                </div>
+            </div>
+
+            <div class="reference-item">
+                <img src="images/garbage.webp" alt="">
+                <div>
+                    <strong><a href="#garbage-collection">Garbage Collection</a></strong>
+                    <p>Remove a barrier and occupy its square.</p>
+                </div>
+            </div>
+
+        
+<a class="back" href="#contents">Contents ↑</a></div>
