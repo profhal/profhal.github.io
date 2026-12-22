@@ -24,7 +24,7 @@ permalink: /wayfinder/playwhatyouhave/
 <div id="pwh">
 <p>Open up the chess set. Take out one black pawn and one white pawn. You can leave the other 30 pieces in the box.</p>
 <p>Find a quarter and grab a friend. You’re ready to play WayFinder.</p>
-<div class="links"><a class="roll" href="../dice-roller/">Open the Dice Roller</a><a href="../rules/">Rules of Play</a></div>
+<div class="links"><a class="roll" href="dice-roller/">Open the Dice Roller</a><a href="../rules/">Rules of Play</a></div>
 
 <h2>Start with <em>The Midwest</em></h2>
 <p>How many barriers do you need for this maze? Take a look.</p>
