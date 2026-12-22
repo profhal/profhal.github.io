@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Musings"
-display_title: "Musings: <em>Curiosity is sufficient justification</em>"
+title: "ProfHal"
+display_title: "<em>Curiosity is sufficient justification</em>"
 ---
 <div class="featured-section" markdown="1">
 ## *Atelier*
@@ -31,7 +31,7 @@ Navigate a maze using dice. Roll. Plan. Navigate. Adapt.
 </div>
 
 <div class="featured-section" markdown="1">
-## Other Topics
+## *Other Topics*
 
 - [Math](/math/)
 - [Programming](/programming/)
