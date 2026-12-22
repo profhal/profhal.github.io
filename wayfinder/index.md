@@ -22,22 +22,18 @@ WayFinder is a board game where players navigate a maze using dice.
 
 Rules of game play
 
-### 2. [Rules of Play](rules/)
-
-Rules of game play
-
-### 3. [Play What You Have](playwhatyouhave/)
+### 2. [Play What You Have](playwhatyouhave/)
 
 Learn how to play with what you might have around the house.
 
-### 4. [Maze Library](maze-library/)
+### 3. [Maze Library](maze-library/)
 
 Instruction vocabulary and semantics.
 
-### 5. Maze Builder
+### 4. Maze Builder
 
 *Coming soon.*
 
-### 6. [Play Online](https://profhal.github.io/gamechancestrategy/wayfinder.html)
+### 5. [Play Online](https://profhal.github.io/gamechancestrategy/wayfinder.html)
 
 Try [WayFinder online](https://profhal.github.io/gamechancestrategy/wayfinder.html) against various agents (playable, but still in development).
