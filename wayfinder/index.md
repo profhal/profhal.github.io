@@ -38,6 +38,6 @@ Instruction vocabulary and semantics.
 
 *Coming soon.*
 
-### 6. Play Online
+### 6. [Play Online](https://profhal.github.io/gamechancestrategy/wayfinder.html)
 
 Try [WayFinder online](https://profhal.github.io/gamechancestrategy/wayfinder.html) against various agents (playable, but still in development).
