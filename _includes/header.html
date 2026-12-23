@@ -1,13 +1,25 @@
-<header class="site-header" role="banner">
-
-  <div class="wrapper">
-    {%- assign default_paths = site.pages | map: "path" -%}
-    {%- assign page_paths = site.header_pages | default: default_paths -%}
-
-    {%- if page_paths -%}
-    <a class="site-title" rel="author" href="{{ '/' | relative_url }}">
-    {{ site.title | escape }}
-    </a>
-    {%- endif -%}
-  </div>
-</header>
+{% assign path_parts = page.url | split: "/" %}
+{% assign section = path_parts[1] %}
+{% assign parent_name = '' %}
+{% case section %}
+  {% when 'wayfinder' %}{% assign parent_name = 'WayFinder' %}
+  {% when 'learning-to-play' %}{% assign parent_name = 'Learning to Play' %}
+  {% when 'refactor' %}{% assign parent_name = 'Refactor' %}
+  {% when 'math' %}{% assign parent_name = 'Math' %}
+  {% when 'programming' %}{% assign parent_name = 'Programming' %}
+  {% when 'atelier' %}{% assign parent_name = 'Atelier' %}
+  {% when 'cmpsc121' %}{% assign parent_name = 'C++ Programming Problems' %}
+{% endcase %}
+{% assign parent_path = '/' | append: section | append: '/' %}
+<nav class="trail" aria-label="Breadcrumb">
+  <a href="{{ '/' | relative_url }}">ProfHal</a>
+  {% if page.url != '/' %}
+    {% if parent_name != '' and page.url != parent_path %}
+      / <a href="{{ parent_path | relative_url }}">{{ parent_name }}</a>
+    {% endif %}
+    {% if page.url contains '/refactor/challenges/' and page.url != '/refactor/challenges/' %}
+      / <a href="{{ '/refactor/challenges/' | relative_url }}">Challenges</a>
+    {% endif %}
+    / <span aria-current="page">{{ page.title | default: '404' | escape }}</span>
+  {% endif %}
+</nav>

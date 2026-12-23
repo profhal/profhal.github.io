@@ -1,38 +1,43 @@
 ---
 layout: page
-title: "ProfHal"
-display_title: "<em>Curiosity is sufficient justification</em>"
+title: ProfHal
+display_title: "<em>Curiosity is sufficient justification.</em>"
 ---
-<div class="featured-section" markdown="1">
-## *Atelier*
 
-An exploration of games, chance, and strategy—starting with players
-who know the rules but have no idea how to win.
+## Games, Chance, and Strategy
+
+What happens when two players know the rules but have no idea how to win?
 
 ### [Learning to Play](/learning-to-play/)
 
-A living exploration, one game at a time. From naive play to increasingly sophisticated strategies. Check back as things will evolve.
+Follow the experiments, one game at a time, as the players discover better strategies.
 
 ### [The Arcade](https://profhal.github.io/gamechancestrategy/)
 
 Play the games, challenge the agents, and make your own discoveries.
-</div>
 
-<div class="featured-section" markdown="1">
-## *Board Games*
+<!--
+### [Atelier](/atelier/)
 
-A collection of board games I have designed.
+Explore the framework behind the experiments and the mathematics of incomplete strategies.
+-->
+
+---
+
+## Board Games
 
 ### [WayFinder](/wayfinder/)
 
-Navigate a maze using dice. Roll. Plan. Navigate. Adapt.
+Roll. Plan. Navigate. Adapt. Race through a maze with directions determined by dice.
 
+Have a chessboard, a quarter, and two phones? [Play What You Have](/wayfinder/playwhatyouhave/).
 
-</div>
+---
 
-<div class="featured-section" markdown="1">
-## *Other Topics*
+## Mathematics and Programming
 
-- [Math](/math/)
-- [Programming](/programming/)
-</div>
+### [Computational Diversions](https://profhal.github.io/computationaldiversions/)
+
+Guide aircraft through crowded skies or plan a dive for a sushi restaurant. Each programming problem unfolds in stages.
+
+Browse articles on [math](/math/) and [programming](/programming/).

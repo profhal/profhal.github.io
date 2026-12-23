@@ -4,7 +4,7 @@ title: Programming
 permalink: /programming/
 ---
 
-## Progamming Related Articles
+## Programming Related Articles
 
 Articles I have written to support my classes.
 

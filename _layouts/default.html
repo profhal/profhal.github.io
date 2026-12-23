@@ -1,36 +1,28 @@
-<!DOCTYPE html>
-<html lang="{{ page.lang | default: site.lang | default: "en" }}">
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
+{% include head.html %}
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  {% include header.html %}
+  <main id="main">{{ content }}</main>
+  <script>
+    document.querySelectorAll(".post-content table").forEach(function (table) {
+      const box = document.createElement("div");
+      box.className = "scroll-table";
+      table.before(box);
+      box.appendChild(table);
+    });
+  </script>
+<footer class="end">
+<a href="{{ '/' | relative_url }}">ProfHal</a>
+<a href="https://github.com/{{ site.github_username }}">GitHub</a>
+<a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+<a href="#top">Back to top ↑</a>
+</footer>
 
-
-  {%- include head.html -%}
-
-    <script>
-    MathJax = {
-    tex: {
-        inlineMath: [['$', '$'], ['\\(', '\\)']],
-        displayMath: [['$$', '$$'], ['\\[', '\\]']]
-    }
-    };
-    </script>
-
-    <script
-    id="MathJax-script"
-    async
-    src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
-    </script>  
-
-  <body>
-
-    {%- include header.html -%}
-
-    <main class="page-content" aria-label="Content">
-      <div class="wrapper">
-        {{ content }}
-      </div>
-    </main>
-
-    {%- include footer.html -%}
-
-  </body>
-
+<p class="copyright">
+&copy; {{ site.time | date: "%Y" }} Hal Smith.
+All rights reserved.
+</p>
+</body>
 </html>

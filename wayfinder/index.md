@@ -1,7 +1,6 @@
 ---
 layout: wayfinder
 title: WayFinder
-subtitle: Find your own way.
 permalink: /wayfinder/
 ---
 <link rel="stylesheet" href="rules/rules.css">
@@ -28,7 +27,7 @@ Learn how to play with what you might have around the house.
 
 ### 3. [Maze Library](maze-library/)
 
-Instruction vocabulary and semantics.
+Choose a maze and arrange the barriers on your board.
 
 ### 4. Maze Builder
 

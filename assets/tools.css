@@ -1,0 +1,12 @@
+@import url("palette.css");
+/* Preserve chart series colors and the printed compass face. */
+html,body { background:var(--paper); color:var(--ink); }
+h1,h2,h3 { color:var(--purple); font-family:Georgia,serif; }
+body a { color:var(--link); }
+body nav { background:var(--purple); border-bottom-color:var(--gold); }
+body nav a { color:var(--paper); }
+body #roll, body .actions button[aria-pressed=true] { background:var(--purple); color:white; }
+body #tray { background:var(--purple); }
+body #tray .cell:not(.on) { color:#eee6fa; border-color:#9476ae; }
+body #tray .cell.on { border-color:var(--gold); }
+body #tray .cell b { background:var(--link); }

@@ -2,19 +2,19 @@
 layout: default
 ---
 <article class="post">
-
-  <header class="post-header">
-    <h1 class="page-heading">
-    {% if page.display_title %}
-        {{ page.display_title }}
-    {% else %}
-        {{ page.title | escape }}
-    {% endif %}
-    </h1>
+  {% if page.title %}
+  <header>
+    {% if page.chapter %}<small>Chapter {{ page.chapter }}</small>{% endif %}
+    <h1>{% if page.display_title %}{{ page.display_title }}{% else %}{{ page.title | escape }}{% endif %}</h1>
+    {% if page.subtitle %}<p class="subtitle">{{ page.subtitle | escape }}</p>{% endif %}
   </header>
-
-  <div class="post-content">
-    {{ content }}
-  </div>
-
+  {% endif %}
+  <div class="post-content">{{ content }}</div>
+  {% if page.chapter %}
+    <a href="{{ '/learning-to-play/' | relative_url }}">← Table of Contents</a>
+  {% elsif page.url contains '/wayfinder/' and page.url != '/wayfinder/' %}
+    <a href="{{ '/wayfinder/' | relative_url }}">← WayFinder</a>
+  {% elsif page.url contains '/refactor/' and page.url != '/refactor/' %}
+    <a href="{{ '/refactor/' | relative_url }}">← Refactor</a>
+  {% endif %}
 </article>

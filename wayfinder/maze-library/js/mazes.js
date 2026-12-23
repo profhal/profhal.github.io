@@ -75,4 +75,3 @@ function renderMaze(maze) {
     return mazeElement;
 }
 
-renderMaze(maze);
