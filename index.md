@@ -42,4 +42,6 @@ A collection of programming problems that unfold in stages. Things can get out o
 
 ### Understand: [Explorations and Explanations](/explorations/)
 
-Browse articles on [math](/math/) and [programming](/programming/).
+A collection of articles related to math and programming.
+
+- *Spoiler Alert!* Some of the articles provide significant hints to solving the problems in [Computational Diversions](https://profhal.github.io/computationaldiversions/). 
