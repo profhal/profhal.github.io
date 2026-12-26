@@ -36,15 +36,19 @@ plugins:
 collections:
   atelier:
     output: true
-    permalink: /atelier/:name/    
+    permalink: /atelier/:name/
 
+
+
+collections_dir: explorations
+
+collections:
   math:
     output: true
-    permalink: /math/:name/
-
+    permalink: /explorations/math/:path/
   programming:
     output: true
-    permalink: /programming/:name/
+    permalink: /explorations/programming/:path/
 
 
 

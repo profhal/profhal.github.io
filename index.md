@@ -40,6 +40,6 @@ Have a chessboard, a quarter, and two phones? [Play What You Have](/wayfinder/pl
 
 A collection of programming problems that unfold in stages. Things can get out of hand quickly. 
 
-### Understand: Explorations and Explanations
+### Understand: [Explorations and Explanations](/explorations/)
 
 Browse articles on [math](/math/) and [programming](/programming/).
