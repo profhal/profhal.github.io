@@ -2,6 +2,7 @@
 layout: page
 title: "On Removing Elements from a Vector"
 category: cpp
+date: 2026-09-28
 ---
 
 In C++, when it comes time to remove elements from a `vector<>`, you have two choices:

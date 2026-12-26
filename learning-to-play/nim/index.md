@@ -3,6 +3,8 @@ layout: chapter
 title: "Nim"
 subtitle: "Understanding Incomplete Strategies"
 chapter: 2
+date: 2026-11-14
+revised: 2026-11-18
 permalink: /learning-to-play/nim/
 ---
 

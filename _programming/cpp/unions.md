@@ -2,6 +2,7 @@
 layout: page
 title: "Unions"
 category: cpp
+date: 2026-09-28
 ---
 
 Structured data is commonly used in programming languages. It enables us to model real-world concepts effectively by gathering various pieces of information into a common container. In C++, one option is to use a `struct`. For example, we might define a `Image` (`pixels` is a pointer to an array of length `width` * `height`) as

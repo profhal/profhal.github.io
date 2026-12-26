@@ -2,6 +2,7 @@
 layout: page
 title: "Protected/Private Base Classes - Part 2"
 category: cpp
+date: 2026-09-28
 ---
 
 This is a continuation of the discussion, [Protected/Private Base Classes - Part 1]({% link _programming/cpp/protected_private_base_classes_part_01.md %}), where we asserted that using protected or private inheritance to leverage behavior of class is not a good practice. Rather, we argued for composition (having an attribute or an object local to a method).

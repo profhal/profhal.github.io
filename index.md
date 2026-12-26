@@ -36,8 +36,10 @@ Have a chessboard, a quarter, and two phones? [Play What You Have](/wayfinder/pl
 
 ## Mathematics and Programming
 
-### [Computational Diversions](https://profhal.github.io/computationaldiversions/)
+### Be Curious: [Computational Diversions](https://profhal.github.io/computationaldiversions/)
 
-Guide aircraft through crowded skies or plan a dive for a sushi restaurant. Each programming problem unfolds in stages.
+A collection of programming problems that unfold in stages. Things can get out of hand quickly. 
+
+### Understand: Explorations and Explanations
 
 Browse articles on [math](/math/) and [programming](/programming/).

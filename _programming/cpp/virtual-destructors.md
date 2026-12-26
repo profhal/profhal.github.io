@@ -2,6 +2,7 @@
 layout: page
 title: "Virtual Destructors"
 category: cpp
+date: 2026-09-28
 ---
 
 Declaring destructors `virtual` is important in C++ when using inheritance. The reason we declare operations to be `virtual` is that when they are combined with pointers we can achieve polymorphism.

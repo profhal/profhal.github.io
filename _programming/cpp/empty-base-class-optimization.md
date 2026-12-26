@@ -2,6 +2,7 @@
 layout: page
 title: "Empty Base Class Optimization"
 category: cpp
+date: 2026-09-28
 ---
 
 There are times when we create classes that don’t have any internals and might simply look like

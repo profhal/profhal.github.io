@@ -7,6 +7,15 @@ layout: default
     {% if page.chapter %}<small>Chapter {{ page.chapter }}</small>{% endif %}
     <h1>{% if page.display_title %}{{ page.display_title }}{% else %}{{ page.title | escape }}{% endif %}</h1>
     {% if page.subtitle %}<p class="subtitle">{{ page.subtitle | escape }}</p>{% endif %}
+    {% if page.date %}
+    <div class="article-date">
+      <em>Published {{ page.date | date: "%B %-d, %Y" }}
+        {% if page.revised %}
+        · Revised {{ page.revised | date: "%B %-d, %Y" }}
+        {% endif %}
+      </em>
+    </div>
+    {% endif %}
   </header>
   {% endif %}
   <div class="post-content">{{ content }}</div>

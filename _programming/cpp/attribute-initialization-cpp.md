@@ -2,6 +2,7 @@
 layout: page
 title: "Attribute Initialization (C++)"
 category: cpp
+date: 2026-09-28
 ---
 
 Classes will often have attributes and those attributes typically need a default value when an instance is created. One way to initialize the attributes, is to assign values in the constructor. For example, if we have the class

@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Stacking Bowls
+date: 2026-09-23
 ---
 
 While putting dishes away, a question occurred to me. I have 12 bowls in 6 colors (2 each). The cupboard height limits stacks of bowls to 4. So, there are three stacks. The question was, "Can I create stacks where no stack has a repeat color?"

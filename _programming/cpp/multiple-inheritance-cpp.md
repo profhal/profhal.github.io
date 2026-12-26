@@ -2,6 +2,7 @@
 layout: page
 title: "Multiple Inheritance (C++)"
 category: cpp
+date: 2026-10-04
 ---
 
 In C++, it is possible for a class to inherit from multiple base classes. This is called multiple inheritance. There are two forms of inheritance:

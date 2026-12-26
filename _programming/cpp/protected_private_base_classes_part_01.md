@@ -2,6 +2,7 @@
 layout: page
 title: "Protected/Private Base Classes - Part 1"
 category: cpp
+date: 2026-09-28
 ---
 
 When creating a subclass in C++, most of the time the base class is declared to be `public`. For example, we might subclass `Vehicle` by `Car` and would have 
