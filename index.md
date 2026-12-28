@@ -26,11 +26,11 @@ Explore the framework behind the experiments and the mathematics of incomplete s
 
 ## Board Games
 
-### [WayFinder](/wayfinder/)
+### [WayFinder](/board-games/wayfinder/)
 
 Roll. Plan. Navigate. Adapt. Race through a maze with directions determined by dice.
 
-Have a chessboard, a quarter, and two phones? [Play What You Have](/wayfinder/playwhatyouhave/).
+- Have a chessboard, a quarter, and two phones? [Play What You Have](/board-games/wayfinder/playwhatyouhave/).
 
 ---
 

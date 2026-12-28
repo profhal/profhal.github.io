@@ -35,7 +35,7 @@ a:hover { color: var(--hover); }
 :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 h1,h2,h3,h4 { color: var(--purple); line-height: 1.12; text-wrap: pretty; }
 h1 { font-size: clamp(2.25rem,7vw,3.5rem); letter-spacing: -.035em; margin: 3rem 0 1.5rem; }
-h2 { margin: 3rem 0 1rem; }
+h2 { margin: 3rem 0 1rem; font-variant: small-caps;}
 h3,h4 { margin: 1.8rem 0 .45rem; }
 h3 + p, h4 + p { margin-top: 0; }
 .post > header small { display:block; margin-top: 2.5rem; text-transform: uppercase; letter-spacing: .12em; }
